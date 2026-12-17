@@ -1,5 +1,6 @@
 ---
 import ThemeToggle from "../react/ThemeToggle";
+import Logo from "./Logo.astro";
 
 const navItems = [
   { name: "Proyectos", href: "/#proyectos" },
@@ -15,11 +16,7 @@ const navItems = [
   >
     <!-- Logo -->
     <a href="/" class="flex items-center gap-3">
-      <div
-        class="w-11 h-11 bg-brand-500 rounded-[10px] flex items-center justify-center text-white font-extrabold text-[17px] leading-none flex-shrink-0"
-      >
-        ST
-      </div>
+      <Logo class="h-8 w-auto text-neutral-900 dark:text-neutral-50 flex-shrink-0" />
       <span class="font-semibold text-sm text-neutral-900 dark:text-neutral-50"
         >Santiago Trigo</span
       >

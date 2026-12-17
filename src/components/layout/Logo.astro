@@ -1,0 +1,29 @@
+---
+interface Props {
+  class?: string;
+  accentClass?: string;
+}
+
+const { class: className = "", accentClass = "fill-brand-500" } = Astro.props;
+---
+
+<svg
+  class={className}
+  viewBox="20 0 370 282"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+  aria-hidden="true"
+>
+  <g
+    fill="none"
+    stroke="currentColor"
+    stroke-width="48"
+    stroke-linecap="square"
+    stroke-linejoin="miter"
+  >
+    <path d="M220 26 H76 L50 52 V98 L94 142 H172 V216 L142 246 H50"></path>
+    <path d="M140 26 H360"></path>
+    <path d="M282 26 V146"></path>
+  </g>
+  <polygon class={accentClass} points="282,168 282,220 226,276 174,276"></polygon>
+</svg>
