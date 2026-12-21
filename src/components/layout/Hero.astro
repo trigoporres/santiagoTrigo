@@ -1,5 +1,5 @@
 ---
-
+import Logo from "./Logo.astro";
 ---
 
 <section
@@ -7,13 +7,10 @@
 >
   <div class="mx-auto max-w-[1440px] relative">
     <!-- Watermark -->
-    <div
-      class="absolute right-[-60px] top-[-70px] font-extrabold leading-none text-brand-100 dark:text-neutral-800 pointer-events-none select-none tracking-[-0.04em] z-0"
-      style="font-size: clamp(200px, 32vw, 460px)"
-      aria-hidden="true"
-    >
-      ST
-    </div>
+    <Logo
+      class="absolute right-[-60px] top-[-70px] w-[clamp(260px,42vw,600px)] h-auto text-brand-100 dark:text-neutral-800 pointer-events-none select-none z-0"
+      accentClass="fill-current"
+    />
 
     <div class="relative z-10">
       <p
